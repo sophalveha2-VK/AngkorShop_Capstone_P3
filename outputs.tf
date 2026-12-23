@@ -12,7 +12,7 @@ output "rds_endpoint" {
 }
 
 output "bucket_name" {
-  value = aws_s3_bucket.images.bucket
+  value = terraform_data.images_bucket.output.bucket
 }
 
 # Extra outputs used by the test commands
